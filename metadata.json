@@ -1,0 +1,6 @@
+{
+  "name": "WaveguideLab — Rectangular Waveguide Propagation Analyzer",
+  "description": "Full-stack Next.js microwave engineering analyzer for rectangular waveguide TE/TM mode generation, cutoff ranking with Merge Sort, propagation characteristics, and binary/hash mode search (ECT 307).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
